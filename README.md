@@ -83,3 +83,9 @@ A: 把 `music_monitor.py` 里的 `HEADPHONES_SVG` 改成 Clawd 的其他 SVG 动
 ## 许可
 
 随便用，随便改，随便分享 ✌️
+
+## 🙏 致谢 (Acknowledgements)
+
+本项目离不开以下优秀的开源项目：
+
+- **[Clawd on Desk](https://github.com/rullerzhou-afk/clawd-on-desk)** - 由 [rullerzhou-afk](https://github.com/rullerzhou-afk) 创建的可爱又强大的桌面宠物，是本项目的核心依赖。
